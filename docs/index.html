@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raindrop Desktop — Irrigation design for Windows and Linux</title>
+<meta name="description" content="Draw irrigation layouts, size pipes and check pressure in standalone desktop CAD. Download the Raindrop Desktop preview for Windows or Linux.">
+<meta name="theme-color" content="#f7faf9">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M5 14l7 7 7-7"/></symbol>
+<symbol id="win" viewBox="0 0 32 32"><path fill="#087cd9" stroke="none" d="M1 1h14v14H1zm16 0h14v14H17zM1 17h14v14H1zm16 0h14v14H17z"/></symbol>
+<symbol id="linux" viewBox="0 0 36 36"><g stroke="none"><path fill="#142434" d="M18 1c-6 0-7 5-7 10 0 4-7 9-7 16 0 5 7 7 14 7s14-2 14-7c0-7-7-12-7-16 0-5-1-10-7-10Z"/><ellipse cx="18" cy="22.5" rx="9" ry="10" fill="#fff"/><ellipse cx="15" cy="10" rx="2.6" ry="3.4" fill="white"/><ellipse cx="21" cy="10" rx="2.6" ry="3.4" fill="white"/><path fill="#10253a" d="M15 8.5h1v3h-1zm5 0h1v3h-1z"/><path fill="#ffb123" d="M12 13q6-5 12 0l-6 4zM3 27q7-5 13 5Q7 37 1 32zm30 0q-7-5-13 5 9 5 15 0z"/></g></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><img src="icon.png" width="40" height="40" alt="">Raindrop <span>Desktop</span></a>
+<nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#workflow">How it works</a><a href="#install">Install guide</a></nav>
+<a class="history" href="https://github.com/timgrote/raindrop-desktop/releases">Release history <svg><use href="#arrow"/></svg></a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap intro">
+<div class="copy">
+<div class="eyebrow"><i></i> Standalone irrigation CAD</div>
+<h1>Design irrigation.<br><em>Check the flow.</em></h1>
+<p>Lay out sprinklers, route pipes and check water pressure in one DWG drawing. Raindrop Desktop runs on Windows and Linux without AutoCAD.</p>
+<div class="actions"><a class="btn" href="#downloads"><svg><use href="#download"/></svg> Download Raindrop</a><a class="learn" href="#workflow">How it works <svg><use href="#down"/></svg></a></div>
+</div>
+<figure aria-label="Illustrated irrigation plan with sprinkler coverage and pipes">
+<div class="plan" id="plan">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 560" role="img" aria-label="Sample residential plan with overlapping blue sprinkler arcs, branched pipes and a valve"><defs>
+<pattern id="pave" width="26" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H26V10H0V20H26M13 10V20" stroke="#acb8aa" stroke-width=".8" fill="none"/></pattern>
+<pattern id="roof" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V5" stroke="#b5bcb4" stroke-width="1.6"/></pattern>
+<pattern id="grass" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M3 6l2 1m4 4 1-2" stroke="#93b585" stroke-width=".8"/></pattern>
+<pattern id="water" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".9" fill="#008ac8" opacity=".38"/></pattern>
+<g id="tree"><polygon points="25.1,0.0 27.5,5.8 25.7,11.5 22.1,16.1 19.5,21.7 13.8,23.9 9.6,29.6 3.2,30.8 -3.3,31.2 -9.5,29.3 -15.8,27.3 -21.0,23.4 -25.1,18.2 -24.9,11.1 -29.1,6.2 -26.6,0.0 -30.5,-6.5 -28.9,-12.9 -25.4,-18.5 -18.4,-20.5 -13.2,-22.8 -9.5,-29.4 -3.1,-29.2 2.8,-27.0 9.4,-28.9 15.5,-26.9 19.1,-21.2 24.4,-17.7 29.2,-13.0 28.9,-6.1" fill="#bcd59f" stroke="#638a66" stroke-width=".85"/><polygon points="25.6,0.0 22.1,4.7 23.5,10.4 21.4,15.5 14.1,15.7 10.6,18.4 6.6,20.5 2.5,24.1 -2.7,25.9 -7.7,23.7 -13.0,22.6 -17.2,19.1 -18.6,13.5 -20.1,9.0 -23.1,4.9 -21.6,0.0 -25.9,-5.5 -22.3,-9.9 -17.4,-12.7 -16.2,-18.0 -12.9,-22.3 -7.8,-23.9 -2.6,-25.1 2.4,-23.0 8.1,-25.0 12.9,-22.3 17.2,-19.1 18.0,-13.1 22.6,-10.1 23.8,-5.1" fill="#d3e3af" stroke="#84a877" stroke-width=".85"/><path transform="rotate(0)" d="M0 0L-4 -15m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(30)" d="M0 0L0 -25m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(60)" d="M0 0L-2 -23m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(90)" d="M0 0L-2 -19m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(120)" d="M0 0L0 -17m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(150)" d="M0 0L1 -15m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(180)" d="M0 0L1 -17m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(210)" d="M0 0L-3 -15m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(240)" d="M0 0L1 -18m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(270)" d="M0 0L-3 -18m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(300)" d="M0 0L0 -23m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><path transform="rotate(330)" d="M0 0L4 -15m0 5 5-5" stroke="#709463" stroke-width=".75" opacity=".68"/><circle r="3" fill="#729963"/><path d="M-4 0H4M0 4v-8" stroke="white"/></g>
+<g id="shrub"><circle r="11" fill="#bdd89e" stroke="#86a47c"/><path d="M-6-3Q-9 0-5 5M5-5Q9 0 4 6M-2-6v9l6-4" fill="none" stroke="#7d9e67"/></g>
+<g id="head"><circle r="8" fill="white" stroke="#075ea4" stroke-width="2"/><circle r="4.1" fill="#028ee0"/><path d="M0-12V-5M0 5v7M-12 0h7m10 0h7" stroke="#075ea4" stroke-width="1.4"/></g>
+</defs>
+<g transform="translate(361 266) rotate(-9) translate(-361 -266)">
+<g stroke="#91a79a" stroke-width="1.2">
+<path d="M64 88H678V452H64Z" fill="#e7ecdc"/>
+<path d="M77 102H666V440H77Z" fill="#d3e5be"/>
+<path d="M98 129H643V410H98Z" fill="#ebebe0"/>
+<path d="M98 129H643V410H98Z" fill="url(#pave)"/>
+<path d="M117 150H621V389H117Z" fill="#e1efca"/>
+<path d="M117 150H621V389H117Z" fill="url(#grass)" opacity=".5"/>
+<path d="M459 69H686V286H552V206H459Z" fill="#fdfdf8" stroke-width="2.6"/>
+<path d="M469 79H676V276H562V196H469Z" fill="#e7e9e3"/>
+<path d="M469 79H676V276H562V196H469Z" fill="url(#roof)"/>
+<path d="M469 79l57 58-57 59m57-59h93l57-58m-57 58v82l57 57m-57-57-57 57m57-139-57 59" fill="none"/>
+<path d="M553 206h-85v48h85m-15-48v48m-8-48v48m-8-48v48m-8-48v48m-8-48v48m-8-48v48m-8-48v48m-8-48v48" fill="#f6f2e6"/>
+<path d="M59 88H22M59 452H22M35 88V452M29 94l12-12m-12 376 12-12M64 463v30M678 463v30M64 483h614M58 489l12-12m602 12 12-12" fill="none"/>
+<g stroke-dasharray="12 4 2 4" fill="none"><path d="M51 67H705V465H51Z"/></g>
+</g>
+<g fill="#4d706c" font-family="monospace" font-size="13" text-anchor="middle"><text x="370" y="479">24.00 m</text><text transform="translate(29 267) rotate(-90)">14.20 m</text></g>
+<use href="#shrub" x="91" y="115"/><use href="#shrub" x="111" y="116"/><use href="#shrub" x="131" y="112"/><use href="#shrub" x="151" y="116"/><use href="#shrub" x="171" y="118"/><use href="#shrub" x="191" y="112"/><use href="#shrub" x="211" y="113"/><use href="#shrub" x="231" y="114"/><use href="#shrub" x="251" y="117"/><use href="#shrub" x="271" y="113"/><use href="#shrub" x="291" y="117"/><use href="#shrub" x="311" y="116"/><use href="#shrub" x="331" y="115"/><use href="#shrub" x="351" y="113"/><use href="#shrub" x="371" y="116"/><use href="#shrub" x="391" y="118"/><use href="#shrub" x="411" y="113"/><use href="#shrub" x="431" y="115"/><use href="#shrub" x="96" y="427"/><use href="#shrub" x="117" y="424"/><use href="#shrub" x="138" y="423"/><use href="#shrub" x="159" y="425"/><use href="#shrub" x="180" y="424"/><use href="#shrub" x="201" y="423"/><use href="#shrub" x="222" y="427"/><use href="#shrub" x="243" y="424"/><use href="#shrub" x="264" y="425"/><use href="#shrub" x="285" y="425"/><use href="#shrub" x="306" y="424"/><use href="#shrub" x="327" y="424"/><use href="#shrub" x="348" y="423"/><use href="#shrub" x="369" y="424"/><use href="#shrub" x="390" y="428"/><use href="#shrub" x="411" y="426"/><use href="#shrub" x="432" y="424"/><use href="#shrub" x="453" y="424"/><use href="#shrub" x="474" y="424"/><use href="#shrub" x="495" y="424"/><use href="#shrub" x="516" y="424"/><use href="#shrub" x="537" y="427"/><use href="#shrub" x="558" y="424"/><use href="#shrub" x="579" y="426"/><use href="#shrub" x="600" y="423"/><use href="#shrub" x="621" y="428"/><use href="#shrub" x="87" y="134"/><use href="#shrub" x="87" y="153"/><use href="#shrub" x="88" y="172"/><use href="#shrub" x="87" y="191"/><use href="#shrub" x="88" y="210"/><use href="#shrub" x="85" y="229"/><use href="#shrub" x="85" y="248"/><use href="#shrub" x="86" y="267"/><use href="#shrub" x="86" y="286"/><use href="#shrub" x="86" y="305"/><use href="#shrub" x="86" y="324"/><use href="#shrub" x="87" y="343"/><use href="#shrub" x="88" y="362"/><use href="#shrub" x="86" y="381"/><use href="#shrub" x="87" y="400"/><use href="#tree" transform="translate(88 129) scale(1.62) rotate(155)"/><use href="#tree" transform="translate(160 104) scale(0.9) rotate(273)"/><use href="#tree" transform="translate(270 98) scale(1.16) rotate(28)"/><use href="#tree" transform="translate(401 111) scale(1.3) rotate(218)"/><use href="#tree" transform="translate(82 212) scale(1.12) rotate(183)"/><use href="#tree" transform="translate(83 361) scale(1.32) rotate(154)"/><use href="#tree" transform="translate(120 427) scale(1.62) rotate(19)"/><use href="#tree" transform="translate(199 429) scale(0.86) rotate(1)"/><use href="#tree" transform="translate(467 428) scale(1.13) rotate(41)"/><use href="#tree" transform="translate(634 419) scale(1.67) rotate(226)"/><use href="#tree" transform="translate(656 335) scale(0.93) rotate(290)"/><use href="#tree" transform="translate(649 383) scale(0.85) rotate(271)"/><use href="#tree" transform="translate(361 420) scale(0.86) rotate(197)"/><use href="#tree" transform="translate(583 418) scale(0.88) rotate(251)"/><g class="coverage"><g transform="translate(143 169) rotate(0)"><path d="M0 0H141A141 141 0 0 1 0 141Z" fill="#33baff" fill-opacity=".20" stroke="#168ad1" stroke-width="1.55" stroke-dasharray="6 4"/><path d="M0 0H141A141 141 0 0 1 0 141Z" fill="url(#water)"/><path transform="rotate(15)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(30)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(45)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(60)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(75)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/></g><g transform="translate(288 169) rotate(0)"><path d="M0 0H141A141 141 0 0 1 -141 0Z" fill="#33baff" fill-opacity=".20" stroke="#168ad1" stroke-width="1.55" stroke-dasharray="6 4"/><path d="M0 0H141A141 141 0 0 1 -141 0Z" fill="url(#water)"/><path transform="rotate(15)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(30)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(45)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(60)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(75)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(90)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(105)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(120)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(135)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(150)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(165)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/></g><g transform="translate(434 169) rotate(90)"><path d="M0 0H141A141 141 0 0 1 0 141Z" fill="#33baff" fill-opacity=".20" stroke="#168ad1" stroke-width="1.55" stroke-dasharray="6 4"/><path d="M0 0H141A141 141 0 0 1 0 141Z" fill="url(#water)"/><path transform="rotate(15)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(30)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(45)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(60)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(75)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/></g><g transform="translate(143 367) rotate(-90)"><path d="M0 0H141A141 141 0 0 1 0 141Z" fill="#33baff" fill-opacity=".20" stroke="#168ad1" stroke-width="1.55" stroke-dasharray="6 4"/><path d="M0 0H141A141 141 0 0 1 0 141Z" fill="url(#water)"/><path transform="rotate(15)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(30)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(45)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(60)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(75)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/></g><g transform="translate(288 367) rotate(180)"><path d="M0 0H141A141 141 0 0 1 -141 0Z" fill="#33baff" fill-opacity=".20" stroke="#168ad1" stroke-width="1.55" stroke-dasharray="6 4"/><path d="M0 0H141A141 141 0 0 1 -141 0Z" fill="url(#water)"/><path transform="rotate(15)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(30)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(45)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(60)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(75)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(90)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(105)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(120)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(135)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(150)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(165)" d="M6 0H138" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/></g><g transform="translate(434 367) rotate(180)"><path d="M0 0H108A108 108 0 0 1 -108 0Z" fill="#33baff" fill-opacity=".20" stroke="#168ad1" stroke-width="1.55" stroke-dasharray="6 4"/><path d="M0 0H108A108 108 0 0 1 -108 0Z" fill="url(#water)"/><path transform="rotate(15)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(30)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(45)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(60)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(75)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(90)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(105)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(120)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(135)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(150)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(165)" d="M6 0H105" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/></g><g transform="translate(595 367) rotate(180)"><path d="M0 0H68A68 68 0 0 1 0 68Z" fill="#33baff" fill-opacity=".20" stroke="#168ad1" stroke-width="1.55" stroke-dasharray="6 4"/><path d="M0 0H68A68 68 0 0 1 0 68Z" fill="url(#water)"/><path transform="rotate(15)" d="M6 0H65" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(30)" d="M6 0H65" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(45)" d="M6 0H65" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(60)" d="M6 0H65" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/><path transform="rotate(75)" d="M6 0H65" stroke="#028fd7" stroke-dasharray="1 5" stroke-width="1" opacity=".55"/></g></g><g class="pipes">
+<path id="route" d="M142 169V367M288 169V367M434 169V367M142 270H434V321H595V367M355 448V270" stroke-width="7.5" fill="none" stroke="white" stroke-linejoin="round"/>
+
+<path d="M142 169V367M288 169V367M434 169V367M142 270H434V321H595V367M355 448V270" stroke-width="4.3" fill="none" stroke="#075c9d" stroke-linejoin="round"/>
+<g fill="#fff" stroke="#075c9d" stroke-width="2.5"><circle cx="142" cy="270" r="4"/><circle cx="288" cy="270" r="4"/><circle cx="434" cy="270" r="4"/><circle cx="355" cy="270" r="4"/><path d="M344 332h22l-22 20h22Z"/><rect x="345" y="437" width="20" height="20" rx="4"/></g>
+<circle cx="355" cy="447" r="5" fill="#0d82da"/></g><use href="#head" x="143" y="169"/><use href="#head" x="288" y="169"/><use href="#head" x="434" y="169"/><use href="#head" x="143" y="367"/><use href="#head" x="288" y="367"/><use href="#head" x="434" y="367"/><use href="#head" x="595" y="367"/></g>
+<g stroke="#344f57" fill="none" stroke-width="1.4"><path d="M72 75l10-29 10 29-10-6Z"/><path d="M82 46v23l-10 6Z" fill="#344f57"/></g><text x="82" y="39" font-size="13" text-anchor="middle" font-weight="700" fill="#344f57">N</text>
+<g class="pipes"><path d="M220 292 182 339H91" fill="none" stroke="#173e56" stroke-width="1.6"/><circle cx="220" cy="292" r="4" fill="#193e56"/>
+<rect x="50" y="321" width="133" height="38" rx="7" fill="#143349"/><text x="116.5" y="346" fill="white" style="font: bold 16px monospace" text-anchor="middle">Ø 25 mm</text></g>
+<g class="coverage"><path d="M405 161 372 80H291" fill="none" stroke="#007ebf" stroke-width="1.6"/><circle cx="405" cy="161" r="3.5" fill="#007ebf"/><rect x="202" y="61" width="154" height="38" rx="7" fill="#026fc5"/><text x="279" y="86" font-size="16" font-weight="600" fill="white" text-anchor="middle">90° sprinkler</text></g></svg>
+</div>
+<figcaption><span>Layers</span><button type="button" data-layer="coverage" aria-pressed="true"><i></i>Coverage</button><button type="button" data-layer="pipes" aria-pressed="true"><i></i>Pipes</button></figcaption>
+</figure>
+</div></section>
+<section class="downloads" id="downloads"><div class="wrap">
+<div class="title"><div><div class="eyebrow">Downloads</div><h2>Get Raindrop Desktop</h2></div><p class="badge"><i></i> Nightly preview <span id="stamp">2026.12.12.30141</span></p></div>
+<div class="cards">
+<article><div class="os"><svg><use href="#win"/></svg><div><h3>Windows</h3><small>Windows 11 · x64</small></div></div>
+<a id="win-link" class="btn" href="https://github.com/timgrote/raindrop-desktop/releases/download/desktop-2026.12.12.30141/Raindrop-Desktop-2026.12.12.30141-win-x64.zip"><svg><use href="#download"/></svg><span>Download ZIP</span></a>
+<div class="meta"><a href="#windows">Installation steps</a><a hidden id="portable" href="https://github.com/timgrote/raindrop-desktop/releases/download/desktop-2026.12.12.30141/Raindrop-Desktop-2026.12.12.30141-win-x64.zip">Portable ZIP</a><span id="win-label">Portable ZIP</span></div>
+</article>
+<article><div class="os"><svg><use href="#linux"/></svg><div><h3>Linux</h3><small>Ubuntu 24.04 · x86_64</small></div></div>
+<a id="linux-link" class="btn" href="https://github.com/timgrote/raindrop-desktop/releases/download/desktop-2026.12.12.30141/Raindrop-Desktop-2026.12.12.30141-linux-x86_64.AppImage"><svg><use href="#download"/></svg>Download AppImage</a>
+<div class="meta"><a href="#linux-guide">Installation steps</a><span>AppImage</span></div>
+</article>
+</div>
+<p class="note"><strong>Testing preview.</strong> Use a copy of your drawing. The sample catalog is for testing a single irrigation zone. Verify results independently before using them in a project.</p>
+</div></section>
+<section id="workflow" class="wrap block">
+<div class="eyebrow">How it works</div><h2>From a sprinkler layout to pipe sizes</h2>
+<div class="steps">
+<article><svg viewBox="0 0 72 62"><path d="M10 52A42 42 0 0 1 52 10V52Z" fill="#d8f2ff" stroke-dasharray="4 4"/><path d="M52 10v42H10M44 52h16m-8-8v16"/><circle cx="52" cy="52" r="4"/></svg><h3>Place the heads</h3><p>Start a DWG in Raindrop’s CADCraft workspace. Place the water source and aim quarter, half or full-circle sprinklers.</p></article>
+<article><svg viewBox="0 0 72 62"><path d="M6 52h36V10h20M42 31H18"/><path fill="#daf1ff" d="M17 46l12 12V46L17 58Z"/><circle cx="42" cy="31" r="4"/><circle cx="18" cy="31" r="4"/><circle cx="62" cy="10" r="4"/></svg><h3>Connect the zone</h3><p>Trace the supply pipe, branch off to each head and insert a valve. Check the connections as you draw.</p></article>
+<article><svg viewBox="0 0 72 62"><path d="M9 47a27 27 0 1 1 54 0H9ZM15 20l5 5m16-14v7m21 2-5 5M36 38l13-12"/><circle cx="36" cy="38" r="4"/></svg><h3>Size and check</h3><p>Calculate minimum pressure with the built-in solver. Review the suggested pipe size, apply it and save the drawing.</p></article>
+</div>
+</section>
+<section id="install" class="guide"><div class="wrap block">
+<div class="eyebrow">Install guide</div><h2>Get up and running</h2>
+<details id="windows"><summary><svg><use href="#win"/></svg>Windows installation</summary>
+<div class="instructions"><p><b>Setup.exe, when available</b> — Run the installer and confirm the publisher is Irrigation Engineers LLC. Install for your account, then open Raindrop Desktop from Start.</p>
+<p><b>Portable ZIP</b> — Choose Extract All and pick a new folder you can write to. Open the extracted folder and run <code>raindrop-desktop.exe</code>. Keep the entire folder together, including <code>RaindropDesktopData</code>.</p></div></details>
+<details id="linux-guide"><summary><svg><use href="#linux"/></svg>Linux installation and app menu</summary>
+<div class="instructions"><p>Download the AppImage above and save it in <code>~/Downloads</code>. Paste these commands into a terminal to install it for your account and add a launcher. This uses extract-and-run mode so you can skip FUSE.</p>
+<div class="terminal"><button id="copy-btn" hidden><svg><use href="#copy"/></svg><span aria-live="polite">Copy</span></button><pre><code id="commands">(
+  set -e
+  cd "$HOME/Downloads"
+  mkdir -p "$HOME/Applications" "$HOME/.local/share/applications"
+  app="$HOME/Applications/Raindrop-Desktop.AppImage"
+  if [ -e "$app" ] || [ -e "$HOME/.local/share/applications/raindrop-desktop.desktop" ]; then
+    echo "Already installed. Check for updates in Raindrop."
+    exit 1
+  fi
+  file="Raindrop-Desktop-2026.12.12.30141-linux-x86_64.AppImage"
+  echo "6a031122fa37a27f25e5e6abd2e8beb0f140448e510384907389a504a23f8e82  $file" | sha256sum -c -
+  install -m 755 "$file" "$app"
+  cat &gt; "$HOME/.local/share/applications/raindrop-desktop.desktop" &lt;&lt;EOF
+[Desktop Entry]
+Type=Application
+Name=Raindrop Desktop
+Exec="$app" --appimage-extract-and-run
+Icon=applications-graphics
+Categories=Graphics;Engineering;
+Terminal=false
+EOF
+  "$app" --appimage-extract-and-run
+)</code></pre></div>
+<p>Next time, search for <b>Raindrop Desktop</b> in your app menu. On Ubuntu, if the X11 keyboard library is missing, run <code>sudo apt install libxkbcommon-x11-0</code>.</p></div></details>
+<details id="updates"><summary><svg><use href="#download"/></svg>Getting Nightly updates</summary><div class="instructions"><p>Open <b>Help → About Raindrop Desktop</b>, choose <b>Nightly</b> and select <b>Check for Updates</b>. Stable is the default and may have no builds yet.</p><p>When a newer build is available, download it, choose <b>Install on exit and restart</b>, save your work and close every Raindrop window. Older versions may require manual replacement. Keep a backup of your drawings and profile.</p></div></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="icon.png" width="30" height="30" alt="">Raindrop <span>Desktop</span></a><a class="history" href="https://github.com/timgrote/raindrop-desktop/releases">All releases <svg><use href="#arrow"/></svg></a></div></footer>
+</body></html>
